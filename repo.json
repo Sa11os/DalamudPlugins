@@ -16,5 +16,41 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosEstateGuide/0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosEstateGuide/0.1.0.0/latest.zip",
     "LastUpdate": 1796313194
+  },
+  {
+    "Author": "Sallos",
+    "Name": "霓虹过载",
+    "InternalName": "NeonOverdrive",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "输入 /neon 打开设置。总开关控制本机角色的霓虹效果，各部位独立选择，设置自动保存。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "按部位给角色外观、装备和武器开启霓虹循环。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/NeonOverdrive/0.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/NeonOverdrive/0.2.0.0/latest.zip",
+    "LastUpdate": 1796313379
+  },
+  {
+    "Author": "Sallos",
+    "Name": "LookAt",
+    "InternalName": "SallosLookAt",
+    "AssemblyVersion": "0.3.0.0",
+    "Description": "输入 /salloslook 打开设置。当镜头位于角色正面锥角内时，通过客户端原生注视系统同时带动头部和眼睛看向镜头，而不是只转脖子或只转眼球。镜头在背后时不会强行扭头。默认在战斗、过场、坐骑、游泳、第一人称和群组姿势中暂停，以免动作看起来不自然。不干预战斗循环插件。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "镜头转到角色正面时，头和眼睛一起看向镜头。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosLookAt/0.3.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosLookAt/0.3.0.0/latest.zip",
+    "LastUpdate": 1796313381
   }
 ]
