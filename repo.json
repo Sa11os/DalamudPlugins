@@ -1,0 +1,20 @@
+[
+  {
+    "Author": "Sallos",
+    "Name": "招募寻宅",
+    "InternalName": "SallosEstateGuide",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "打开招募详情，点击识别房屋信息，选择地址后通过 Lifestream 前往地块或公寓房间。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "识别队员招募中的住宅地址，一键出发。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosEstateGuide/0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosEstateGuide/0.1.0.0/latest.zip",
+    "LastUpdate": 1796313194
+  }
+]
