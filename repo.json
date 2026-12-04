@@ -60,8 +60,8 @@
     "Author": "Sallos",
     "Name": "保持Q弹",
     "InternalName": "RegaliaBounce",
-    "AssemblyVersion": "0.1.0.1",
-    "Description": "驾驶或搭乘雷迦利亚G型时循环播放本地音乐，让车身沿车头到车尾的方向反复拉长、缩回。输入 /qbounce 调整。",
+    "AssemblyVersion": "0.1.0.2",
+    "Description": "驾驶或搭乘雷迦利亚G型时循环播放内置的《朋友的酒（DJ版）》，车身随节拍拉长、压扁。输入 /qbounce 可换歌或调整拉伸。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -70,8 +70,8 @@
     "LoadPriority": 0,
     "Punchline": "坐上雷迦利亚G型，听歌，保持Q弹。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/RegaliaBounce/0.1.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/RegaliaBounce/0.1.0.1/latest.zip",
-    "LastUpdate": 1796401089
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/RegaliaBounce/0.1.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/RegaliaBounce/0.1.0.2/latest.zip",
+    "LastUpdate": 1796401275
   }
 ]
