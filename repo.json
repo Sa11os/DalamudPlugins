@@ -55,5 +55,23 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/SallosLookAt/0.3.0.1/latest.zip",
     "LastUpdate": 1796313777,
     "Changelog": "设置指令改为 /lookat，简化了设置说明。"
+  },
+  {
+    "Author": "Sallos",
+    "Name": "保持Q弹",
+    "InternalName": "RegaliaBounce",
+    "AssemblyVersion": "0.1.0.1",
+    "Description": "驾驶或搭乘雷迦利亚G型时循环播放本地音乐，让车身沿车头到车尾的方向反复拉长、缩回。输入 /qbounce 调整。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "坐上雷迦利亚G型，听歌，保持Q弹。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/RegaliaBounce/0.1.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Sa11os/DalamudPlugins/main/packages/RegaliaBounce/0.1.0.1/latest.zip",
+    "LastUpdate": 1796401089
   }
 ]
